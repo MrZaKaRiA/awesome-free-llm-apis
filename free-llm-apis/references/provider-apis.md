@@ -6,7 +6,7 @@ APIs run by the companies that train or fine-tune the models themselves.
 
 ## Aion Labs 🇮🇱
 
-Permanent free tier, no credit card required. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.
+Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.
 
 **Get a key:** https://www.aionlabs.ai/app/api-keys/
 
@@ -135,7 +135,6 @@ Free tier, no credit card. Free-tier prompts may be used by Google to improve pr
 | `gemini-3.6-flash` | 1M | Text + Image + Audio + Video | — |
 | `gemini-3.5-flash-lite` | 1M | Text + Image + Audio + Video | — |
 | `gemini-3.1-flash-lite` | 1M | Text + Image + Audio + Video | — |
-| `gemini-2.5-flash` | 1M | Text + Image + Audio + Video | — |
 | `gemini-2.5-flash-lite` | 1M | Text + Image + Audio + Video | — |
 | `gemma-4-31b-it` | 256K | Text + Image | — |
 | `gemma-4-26b-a4b-it` | 256K | Text + Image | — |
